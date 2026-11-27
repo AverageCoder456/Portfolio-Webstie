@@ -56,9 +56,9 @@ const Experience = () => {
               </div>
 
               <div className="experience-card-footer">
-                <span className="experience-tag">Full-Stack Development</span>
-                <span className="experience-tag">REST APIs</span>
-                <span className="experience-tag">Git & Collaboration</span>
+                {(item.tags || ["Full-Stack Development", "REST APIs", "Git & Collaboration"]).map((tag, tIdx) => (
+                  <span key={tIdx} className="experience-tag">{tag}</span>
+                ))}
               </div>
             </motion.div>
           ))}

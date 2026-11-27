@@ -81,24 +81,40 @@ export const portfolioData = {
     },
     {
       institution: "Keins Matriculation Hr. Sec. School",
-      degree: "Schooling: Pre-KG – XII | 12th Grade",
-      period: "2009 – 2024",
+      degree: "Higher Secondary Certificate (12th Grade)",
+      period: "2022 – 2024",
       status: "Completed",
       details: "Score: 85.16%"
+    },
+    {
+      institution: "Keins Matriculation Hr. Sec. School",
+      degree: "Secondary School Leaving Certificate (10th Grade)",
+      period: "2021 – 2022",
+      status: "Completed",
+      details: "Score: 85.14%"
     }
   ],
   experience: [
     {
+      role: "Web Development Intern",
+      company: "Nexvra Solutions",
+      period: "October – November 2026",
+      details: "Completed an intensive web development internship with practical hands-on exposure to building modern web applications. Actively contributed to client and internal project deliverables, built responsive user interfaces, and demonstrated strong problem-solving, creative design thinking, and collaborative teamwork throughout the tenure.",
+      tags: ["Web Development", "Frontend UI", "Teamwork", "Problem Solving"]
+    },
+    {
       role: "Project Intern Trainee, Full Stack Development",
       company: "KNITE INFOTECH",
       period: "June – July 2026",
-      details: "Contributed to a full-stack web application, working across both backend and frontend components as part of a small development team. Gained hands-on exposure to REST API development, database integration, and collaborative software development practices. Used Git for version control while contributing incremental improvements to the codebase."
+      details: "Contributed to a full-stack web application, working across both backend and frontend components as part of a small development team. Gained hands-on exposure to REST API development, database integration, and collaborative software development practices. Used Git for version control while contributing incremental improvements to the codebase.",
+      tags: ["Full-Stack Development", "REST APIs", "Git & Collaboration", "Java & Spring Boot"]
     },
     {
       role: "Frontend Development Intern",
       company: "CubeNSolutions",
       period: "May – June 2026",
-      details: "Built responsive UI components using JavaScript, HTML, and CSS for ongoing frontend projects. Focused on clean, semantic markup and consistent styling for a smooth cross-device experience. Recognized for strong teamwork and a proactive approach to problem-solving throughout the internship."
+      details: "Built responsive UI components using JavaScript, HTML, and CSS for ongoing frontend projects. Focused on clean, semantic markup and consistent styling for a smooth cross-device experience. Recognized for strong teamwork and a proactive approach to problem-solving throughout the internship.",
+      tags: ["Frontend Development", "JavaScript", "HTML & CSS", "Responsive UI"]
     }
   ],
   projects: [
@@ -177,18 +193,44 @@ export const portfolioData = {
       issuer: "Scaler",
       date: "Aug 2026",
       url: ""
+    }
+  ],
+  nptelCertifications: [
+    {
+      title: "Natural Language Processing",
+      issuer: "NPTEL • IIT Kharagpur",
+      period: "Jul – Oct 2026",
+      duration: "12 Week Course",
+      score: "76%",
+      badge: "Elite + Silver",
+      topper: "Top 5% Topper",
+      featured: true
     },
     {
-      title: "Introduction to Machine Learning",
-      issuer: "NPTEL",
-      date: "Apr 2026",
-      url: ""
+      title: "Ethical Hacking",
+      issuer: "NPTEL • IIT Kharagpur",
+      period: "Jul – Oct 2026",
+      duration: "12 Week Course",
+      score: "82%",
+      badge: "Elite + Silver",
+      featured: true
     },
     {
       title: "Python for Data Science",
-      issuer: "NPTEL",
-      date: "Aug 2025",
-      url: ""
+      issuer: "NPTEL • IIT Madras",
+      period: "Jul – Aug 2025",
+      duration: "4 Week Course"
+    },
+    {
+      title: "Enhancing Soft Skills and Personality",
+      issuer: "NPTEL • IIT Madras",
+      period: "2025"
+    },
+    {
+      title: "Introduction to Machine Learning",
+      issuer: "NPTEL • IIT Madras",
+      period: "Jan – Apr 2026",
+      duration: "12 Week Course"
     }
   ],
   achievements: [],

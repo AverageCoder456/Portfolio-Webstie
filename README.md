@@ -60,6 +60,7 @@ vishal-portfolio/
 │   │   ├── Education.jsx   # Academic timeline
 │   │   ├── DSA.jsx         # Live LeetCode sync & problem-solving dashboard
 │   │   ├── Certifications.jsx # Verified credentials & licenses
+│   │   ├── NPTELCertifications.jsx # NPTEL & IIT certification showcase
 │   │   ├── Contact.jsx     # EmailJS interactive contact form
 │   │   ├── ThankYou.jsx    # Outro scene & social links
 │   │   └── CustomCursor.jsx# Interactive spring trailing cursor

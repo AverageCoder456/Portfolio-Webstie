@@ -10,6 +10,7 @@ import Experience from './components/Experience';
 import Education from './components/Education';
 import DSA from './components/DSA';
 import Certifications from './components/Certifications';
+import NPTELCertifications from './components/NPTELCertifications';
 import Contact from './components/Contact';
 import ThankYou from './components/ThankYou';
 import CustomCursor from './components/CustomCursor';
@@ -73,6 +74,7 @@ function App() {
         <Education />
         <DSA />
         <Certifications />
+        <NPTELCertifications />
         <Contact />
         <ThankYou />
       </main>
