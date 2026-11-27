@@ -5,6 +5,8 @@ import { portfolioData } from '../portfolioData';
 
 const Certifications = () => {
   const certList = portfolioData.certifications;
+  const nptelCount = portfolioData.nptelCertifications?.length || 0;
+  const totalCount = certList.length + nptelCount;
 
   return (
     <section id="certifications">
@@ -15,8 +17,16 @@ const Certifications = () => {
         viewport={{ once: true, margin: '-50px' }}
         transition={{ duration: 0.6 }}
       >
-        <span className="section-subtitle">Verified achievements</span>
-        <h2>Certifications</h2>
+        <div className="section-title-header-row">
+          <div>
+            <span className="section-subtitle">Verified achievements</span>
+            <h2>Certifications</h2>
+          </div>
+          <div className="certs-counter-badge total-counter-badge" title={`${totalCount} Total Verified Credentials`}>
+            <span className="certs-counter-number">{totalCount}</span>
+            <span className="certs-counter-label">Total Verified Credentials</span>
+          </div>
+        </div>
       </motion.div>
 
       <div className="certs-grid">

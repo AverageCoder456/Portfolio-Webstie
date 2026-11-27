@@ -15,8 +15,16 @@ const NPTELCertifications = () => {
         viewport={{ once: true, margin: '-50px' }}
         transition={{ duration: 0.6 }}
       >
-        <span className="section-subtitle">IIT & SWAYAM CERTIFIED</span>
-        <h2>NPTEL CERTIFICATES</h2>
+        <div className="section-title-header-row">
+          <div>
+            <span className="section-subtitle">IIT & SWAYAM CERTIFIED</span>
+            <h2>NPTEL CERTIFICATES</h2>
+          </div>
+          <div className="certs-counter-badge">
+            <span className="certs-counter-number">{nptelList.length}</span>
+            <span className="certs-counter-label">NPTEL Courses</span>
+          </div>
+        </div>
       </motion.div>
 
       <div className="nptel-grid">

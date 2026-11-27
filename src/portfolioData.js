@@ -171,10 +171,34 @@ export const portfolioData = {
       url: "https://coursera.org/verify/5U220UQOTJLK"
     },
     {
+      title: "Programming for Everybody (Getting Started with Python)",
+      issuer: "University of Michigan (via Coursera)",
+      date: "Jun 2025",
+      url: "https://coursera.org/verify/DMSJLZMJNXB7"
+    },
+    {
       title: "AI and Climate Change",
       issuer: "DeepLearning.AI (via Coursera)",
       date: "Mar 2025",
       url: "https://coursera.org/verify/TJENZPFMHD3I"
+    },
+    {
+      title: "Probability and Statistics: To p or not to p?",
+      issuer: "University of London (via Coursera)",
+      date: "Mar 2025",
+      url: "https://coursera.org/verify/0ONEH0NHCDGZ"
+    },
+    {
+      title: "Web Development Fundamentals",
+      issuer: "IBM SkillsBuild",
+      date: "Aug 2026",
+      url: "https://www.credly.com/badges/a4b277dd-2d17-41e6-81bf-2ceb66ea85a3"
+    },
+    {
+      title: "Oracle Java Foundations",
+      issuer: "Oracle",
+      date: "Aug 2026",
+      url: ""
     },
     {
       title: "Data Structures and Algorithms",
@@ -183,7 +207,19 @@ export const portfolioData = {
       url: "https://verify.onwingspan.com"
     },
     {
+      title: "Software Design and Development: Object-oriented Analysis and Design",
+      issuer: "Infosys Springboard",
+      date: "Mar 2025",
+      url: "https://verify.onwingspan.com"
+    },
+    {
       title: "Cloud Computing Fundamentals",
+      issuer: "Infosys Springboard",
+      date: "Jul 2026",
+      url: "https://verify.onwingspan.com"
+    },
+    {
+      title: "Software Testing Methodologies",
       issuer: "Infosys Springboard",
       date: "Jul 2026",
       url: "https://verify.onwingspan.com"
@@ -201,19 +237,13 @@ export const portfolioData = {
       url: "https://verify.onwingspan.com"
     },
     {
-      title: "Oracle Java Foundations",
-      issuer: "Oracle",
-      date: "Aug 2026",
-      url: ""
-    },
-    {
-      title: "Web Development Fundamentals",
-      issuer: "IBM SkillsBuild",
-      date: "Aug 2026",
-      url: ""
-    },
-    {
       title: "Multi-Paradigm Programming with Modern C++",
+      issuer: "Infosys Springboard",
+      date: "Nov 2024",
+      url: "https://verify.onwingspan.com"
+    },
+    {
+      title: "The Modern C++ Challenger",
       issuer: "Infosys Springboard",
       date: "Nov 2024",
       url: "https://verify.onwingspan.com"
@@ -225,10 +255,22 @@ export const portfolioData = {
       url: "https://coursera.org/verify/specialization/OZ1WF8P3BYEV"
     },
     {
+      title: "Operations Research (3): Theory",
+      issuer: "National Taiwan University (via Coursera)",
+      date: "Mar 2025",
+      url: "https://coursera.org/verify/4OXRCXXGHET5"
+    },
+    {
       title: "Fundamentals of Java Programming",
       issuer: "Board Infinity (via Coursera)",
       date: "Mar 2025",
       url: "https://coursera.org/verify/UJTRYA8K0B9E"
+    },
+    {
+      title: "Certificate of Excellence in SQL for Beginners",
+      issuer: "Scaler",
+      date: "Aug 2026",
+      url: ""
     },
     {
       title: "Algorithm Design Techniques",
@@ -243,16 +285,16 @@ export const portfolioData = {
       url: ""
     },
     {
-      title: "Certificate of Excellence in SQL for Beginners",
-      issuer: "Scaler",
-      date: "Aug 2026",
-      url: ""
-    },
-    {
       title: "Learning How to Learn: Powerful Mental Tools",
       issuer: "Deep Teaching Solutions (via Coursera)",
       date: "Feb 2025",
       url: "https://coursera.org/verify/1RYWBALZOVEQ"
+    },
+    {
+      title: "Word Forms and Simple Present Tense",
+      issuer: "UC Irvine (via Coursera)",
+      date: "Feb 2025",
+      url: "https://coursera.org/verify/Y78L6HEVAO4Y"
     }
   ],
   nptelCertifications: [

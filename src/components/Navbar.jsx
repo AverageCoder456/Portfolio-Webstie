@@ -42,6 +42,7 @@ const Navbar = () => {
     { label: 'Projects', target: 'projects' },
     { label: 'Experience', target: 'experience' },
     { label: 'Education', target: 'education' },
+    { label: 'Certificates', target: 'nptel' },
     { label: 'Contact', target: 'contact' }
   ];
 
