@@ -255,6 +255,24 @@ export const portfolioData = {
       url: "https://coursera.org/verify/specialization/OZ1WF8P3BYEV"
     },
     {
+      title: "Population, Food, and Soil",
+      issuer: "Dartmouth College (via Coursera)",
+      date: "Mar 2025",
+      url: "https://coursera.org/verify/UU4SJA8FLKQL"
+    },
+    {
+      title: "Energy and Environment",
+      issuer: "Dartmouth College (via Coursera)",
+      date: "Mar 2025",
+      url: ""
+    },
+    {
+      title: "Environmental Science",
+      issuer: "Dartmouth College (via Coursera)",
+      date: "Mar 2025",
+      url: ""
+    },
+    {
       title: "Operations Research (3): Theory",
       issuer: "National Taiwan University (via Coursera)",
       date: "Mar 2025",
@@ -295,6 +313,62 @@ export const portfolioData = {
       issuer: "UC Irvine (via Coursera)",
       date: "Feb 2025",
       url: "https://coursera.org/verify/Y78L6HEVAO4Y"
+    },
+    {
+      title: "Simply Updify CAMPUSATHON '26",
+      issuer: "Simply Updify • National Level Online Hackathon",
+      date: "Oct 2026",
+      type: "participation",
+      badge: "Hackathon Participant",
+      url: "https://simplyupdify.app/hackathon-certificate"
+    },
+    {
+      title: "Cryptera 2026: Prompt Engineering, Coding Contest & Cyber Ops CTF",
+      issuer: "Coimbatore Institute of Technology (CIT)",
+      date: "Jan 2026",
+      type: "participation",
+      badge: "Symposium Participant",
+      url: ""
+    },
+    {
+      title: "Cryptera 2026: Vibe Coding, CP Royale & Reverse Coding",
+      issuer: "Coimbatore Institute of Technology (CIT)",
+      date: "Jan 2026",
+      type: "participation",
+      badge: "Symposium Participant",
+      url: ""
+    },
+    {
+      title: "Techathon: IdeaForge 2K26",
+      issuer: "Sri Krishna College of Engineering and Technology (SKCET)",
+      date: "Aug 2026",
+      type: "participation",
+      badge: "Certificate of Appreciation",
+      url: ""
+    },
+    {
+      title: "National Space Day-2026 Online Quiz",
+      issuer: "Tamilnadu Astronomy & Science Society (TASS) • ISRO Space Tutor",
+      date: "Aug 2026",
+      type: "participation",
+      badge: "Quiz Participant",
+      url: ""
+    },
+    {
+      title: "100% Attendance & Academic Diligence Recognition",
+      issuer: "Sri Krishna College of Technology (SKCT) • Keerthi'26",
+      date: "2025 – 2026",
+      type: "participation",
+      badge: "Certificate of Appreciation",
+      url: ""
+    },
+    {
+      title: "Energy Efficiency for Sustainable India",
+      issuer: "National Seminar & Awareness Initiative",
+      date: "2025",
+      type: "participation",
+      badge: "Seminar Participant",
+      url: ""
     }
   ],
   nptelCertifications: [

@@ -57,7 +57,7 @@ const Education = () => {
                   className="timeline-content"
                   whileHover={{ y: -4, transition: { duration: 0.2 } }}
                 >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
+                  <div className="timeline-header-row">
                     <h3 className="timeline-degree">{item.degree}</h3>
                     <span className="timeline-period">
                       <Calendar size={12} style={{ marginRight: '4px', verticalAlign: 'middle' }} />
