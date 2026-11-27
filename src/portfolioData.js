@@ -153,16 +153,16 @@ export const portfolioData = {
   },
   certifications: [
     {
-      title: "Cloud Computing Fundamentals",
-      issuer: "Infosys Springboard",
-      date: "Jul 2026",
-      url: "https://verify.onwingspan.com"
-    },
-    {
       title: "AWS Networking Basics",
       issuer: "AWS Training & Certification",
       date: "Jul 2026",
       url: ""
+    },
+    {
+      title: "Cloud Computing Fundamentals",
+      issuer: "Infosys Springboard",
+      date: "Jul 2026",
+      url: "https://verify.onwingspan.com"
     },
     {
       title: "Database Structures and Management with MySQL",
@@ -177,10 +177,16 @@ export const portfolioData = {
       url: "https://verify.onwingspan.com"
     },
     {
-      title: "Web Development Fundamentals",
-      issuer: "IBM SkillsBuild",
-      date: "Aug 2026",
+      title: "Algorithm Design Techniques",
+      issuer: "iamneo (An NIIT Venture)",
+      date: "Jan 2026",
       url: ""
+    },
+    {
+      title: "AI and Climate Change",
+      issuer: "DeepLearning.AI (via Coursera)",
+      date: "Mar 2025",
+      url: "https://coursera.org/verify/TJENZPFMHD3I"
     },
     {
       title: "Oracle Java Foundations",
@@ -189,10 +195,34 @@ export const portfolioData = {
       url: ""
     },
     {
+      title: "Web Development Fundamentals",
+      issuer: "IBM SkillsBuild",
+      date: "Aug 2026",
+      url: ""
+    },
+    {
       title: "Certificate of Excellence in Scaler SQL for Beginners",
       issuer: "Scaler",
       date: "Aug 2026",
       url: ""
+    },
+    {
+      title: "Learning How to Learn: Powerful Mental Tools",
+      issuer: "Deep Teaching Solutions (via Coursera)",
+      date: "Feb 2025",
+      url: "https://coursera.org/verify/1RYWBALZOVEQ"
+    },
+    {
+      title: "Energy and Environment",
+      issuer: "Dartmouth College (via Coursera)",
+      date: "Mar 2025",
+      url: "https://coursera.org/verify/2KUPCM9MBLLD"
+    },
+    {
+      title: "Environmental Science",
+      issuer: "Dartmouth College (via Coursera)",
+      date: "Mar 2025",
+      url: "https://coursera.org/verify/LBNKZT0BC7PI"
     }
   ],
   nptelCertifications: [

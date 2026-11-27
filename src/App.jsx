@@ -73,8 +73,8 @@ function App() {
         <Experience />
         <Education />
         <DSA />
-        <Certifications />
         <NPTELCertifications />
+        <Certifications />
         <Contact />
         <ThankYou />
       </main>
