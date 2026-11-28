@@ -132,18 +132,6 @@ export const portfolioData = {
       details: "Backend system automating onboarding, evaluation, and notification workflows across User, Application, Document, and Review modules."
     },
     {
-      id: "milzo",
-      title: "MILZO – Milk Delivery Management System",
-      description: "A production-ready Milk Delivery Management System designed for distributors and dairy businesses, featuring a full-stack Admin Console with RBAC security, inventory dispatching, and Supabase integration.",
-      technologies: ["React", "Vite", "Node.js", "Express", "Supabase", "PostgreSQL"],
-      image: "https://images.unsplash.com/photo-1527153857715-3908f2ae5e81?w=600&auto=format&fit=crop&q=80",
-      github: "https://github.com/Vishal-0639/MILZO",
-      demo: "",
-      status: "in-development",
-      badge: "Internship Project",
-      details: "Developed during industry internship: complete dairy distribution suite with role-based access control, delivery route dispatching, subscription management, and analytics."
-    },
-    {
       id: "home-medicine-recommender",
       title: "Home Medicine Recommender System",
       description: "A rule-based, data-driven system recommending home medicines from user symptoms via an NLP analysis pipeline.",
