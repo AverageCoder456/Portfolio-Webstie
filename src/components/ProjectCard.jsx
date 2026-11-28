@@ -1,9 +1,10 @@
 import React, { useRef } from 'react';
-import { Github, ExternalLink, Sparkles } from 'lucide-react';
+import { Github, ExternalLink, Sparkles, Clock, Globe } from 'lucide-react';
 
 const ProjectCard = ({ project }) => {
-  const { title, description, technologies, image, github, demo } = project;
+  const { title, description, technologies, image, github, demo, badge } = project;
   const cardRef = useRef(null);
+  const isLive = Boolean(demo);
 
   const handleMouseMove = (e) => {
     const card = cardRef.current;
@@ -50,10 +51,22 @@ const ProjectCard = ({ project }) => {
             }}
           />
           <div className="project-image-overlay">
-            <span className="project-category-badge">
-              <Sparkles size={11} style={{ display: 'inline', marginRight: '4px', verticalAlign: 'middle', color: '#ef4444' }} />
-              FEATURED
-            </span>
+            {isLive ? (
+              <span className="project-category-badge live-badge">
+                <span className="live-dot-pulse"></span>
+                LIVE DEPLOYED
+              </span>
+            ) : (
+              <span className="project-category-badge dev-badge">
+                <Clock size={11} style={{ display: 'inline', marginRight: '4px', verticalAlign: 'middle', color: '#fbbf24' }} />
+                IN DEVELOPMENT
+              </span>
+            )}
+            {badge && (
+              <span className="project-category-badge internship-badge" style={{ marginLeft: '6px' }}>
+                {badge}
+              </span>
+            )}
           </div>
         </div>
 
@@ -82,17 +95,25 @@ const ProjectCard = ({ project }) => {
                 GitHub
               </a>
             )}
-            {demo && (
+            {isLive ? (
               <a
                 href={demo}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary project-btn"
-                title="View Live Demo"
+                title="View Live Demo Deployment"
               >
-                <ExternalLink size={16} />
+                <Globe size={16} />
                 Live Demo
               </a>
+            ) : (
+              <span 
+                className="btn project-btn project-btn-dev" 
+                title="Live deployment currently in development"
+              >
+                <Clock size={14} style={{ marginRight: '5px' }} />
+                In Development
+              </span>
             )}
           </div>
         </div>

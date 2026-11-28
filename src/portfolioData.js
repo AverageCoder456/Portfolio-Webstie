@@ -106,8 +106,10 @@ export const portfolioData = {
       role: "Project Intern Trainee, Full Stack Development",
       company: "KNITE INFOTECH",
       period: "June – July 2026",
-      details: "Contributed to a full-stack web application, working across both backend and frontend components as part of a small development team. Gained hands-on exposure to REST API development, database integration, and collaborative software development practices. Used Git for version control while contributing incremental improvements to the codebase.",
-      tags: ["Full-Stack Development", "REST APIs", "Git & Collaboration", "Java & Spring Boot"]
+      details: "Engineered core modules for the MILZO (Milk Delivery Management System) and client applications, developing RESTful APIs, database schemas, and responsive UI components as part of an agile development team. Used Git for collaborative version control and sprint tracking.",
+      tags: ["Full-Stack Development", "MILZO Project", "REST APIs", "Git & Collaboration", "Java & Spring Boot"],
+      projectLink: "https://github.com/Vishal-0639/MILZO",
+      projectName: "MILZO"
     },
     {
       role: "Frontend Development Intern",
@@ -121,12 +123,25 @@ export const portfolioData = {
     {
       id: "health-coach",
       title: "Health Coach Application System",
-      description: "A backend-focused application for managing users, health coaches, applications and related workflows, secured with JWT.",
+      description: "A complete backend-driven application system for managing users, health coaches, onboarding applications, document verification, and client reviews, secured with JWT authentication.",
       technologies: ["Java", "Spring Boot", "REST APIs", "JWT", "MySQL"],
       image: "/projects/health_coach.jpg",
       github: "https://github.com/Vishal-0639/Health-Coach-Application-System",
-      demo: "",
+      demo: "https://health-coach-application-system.vercel.app",
+      status: "live",
       details: "Backend system automating onboarding, evaluation, and notification workflows across User, Application, Document, and Review modules."
+    },
+    {
+      id: "milzo",
+      title: "MILZO – Milk Delivery Management System",
+      description: "A production-ready Milk Delivery Management System designed for distributors and dairy businesses, featuring a full-stack Admin Console with RBAC security, inventory dispatching, and Supabase integration.",
+      technologies: ["React", "Vite", "Node.js", "Express", "Supabase", "PostgreSQL"],
+      image: "https://images.unsplash.com/photo-1527153857715-3908f2ae5e81?w=600&auto=format&fit=crop&q=80",
+      github: "https://github.com/Vishal-0639/MILZO",
+      demo: "",
+      status: "in-development",
+      badge: "Internship Project",
+      details: "Developed during industry internship: complete dairy distribution suite with role-based access control, delivery route dispatching, subscription management, and analytics."
     },
     {
       id: "home-medicine-recommender",
@@ -136,6 +151,7 @@ export const portfolioData = {
       image: "/projects/homemed.jpg",
       github: "https://github.com/Vishal-0639",
       demo: "",
+      status: "in-development",
       details: "Parses user symptoms and queries an NLP-driven recommender database to suggest safe, common home remedies and dosages."
     }
   ],

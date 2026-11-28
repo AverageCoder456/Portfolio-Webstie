@@ -777,6 +777,48 @@
   text-transform: uppercase;
 }
 
+.project-category-badge.live-badge {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: rgba(16, 185, 129, 0.5);
+  color: #34d399;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.live-dot-pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #10b981;
+  box-shadow: 0 0 8px #10b981;
+  display: inline-block;
+  animation: pulse-green 2s infinite ease-in-out;
+}
+
+@keyframes pulse-green {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(1.3);
+  }
+}
+
+.project-category-badge.dev-badge {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #fbbf24;
+}
+
+.project-category-badge.internship-badge {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.5);
+  color: #ef4444;
+}
+
 .project-content {
   padding: 1.5rem 0 0 0;
   display: flex;
@@ -830,6 +872,50 @@
   flex: 1;
   font-size: 0.8rem;
   padding: 0.6rem 1rem;
+}
+
+.project-btn-dev {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px dashed rgba(245, 158, 11, 0.4);
+  color: #fbbf24;
+  cursor: default;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  user-select: none;
+  border-radius: var(--border-radius-sm);
+}
+
+.project-btn-dev:hover {
+  background: rgba(245, 158, 11, 0.08);
+  border-color: rgba(245, 158, 11, 0.6);
+}
+
+.experience-project-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  transition: all var(--transition-fast);
+  width: fit-content;
+}
+
+.experience-project-link:hover {
+  background: rgba(239, 68, 68, 0.25);
+  border-color: var(--primary);
+  transform: translateX(3px);
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.25);
 }
 
 /* Scene 5: Qualification / Education Redesign (Mariana Style) */

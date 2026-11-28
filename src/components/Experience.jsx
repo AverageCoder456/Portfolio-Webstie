@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Briefcase, Calendar, Building2 } from 'lucide-react';
+import { Briefcase, Calendar, Building2, Github, ExternalLink } from 'lucide-react';
 import { portfolioData } from '../portfolioData';
 
 const Experience = () => {
@@ -53,6 +53,19 @@ const Experience = () => {
 
               <div className="experience-card-body">
                 <p className="experience-details-text">{item.details}</p>
+                {item.projectLink && (
+                  <a 
+                    href={item.projectLink} 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="experience-project-link"
+                    title={`View ${item.projectName || 'project'} on GitHub`}
+                  >
+                    <Github size={13} style={{ display: 'inline', marginRight: '6px', verticalAlign: 'middle' }} />
+                    View {item.projectName} Repository
+                    <ExternalLink size={12} style={{ display: 'inline', marginLeft: '5px', verticalAlign: 'middle' }} />
+                  </a>
+                )}
               </div>
 
               <div className="experience-card-footer">
