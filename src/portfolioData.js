@@ -98,9 +98,9 @@ export const portfolioData = {
     {
       role: "Web Development Intern",
       company: "Nexvra Solutions",
-      period: "October – November 2026",
-      details: "Completed an intensive web development internship with practical hands-on exposure to building modern web applications. Actively contributed to client and internal project deliverables, built responsive user interfaces, and demonstrated strong problem-solving, creative design thinking, and collaborative teamwork throughout the tenure.",
-      tags: ["Web Development", "Frontend UI", "Teamwork", "Problem Solving"]
+      period: "11 Oct 2026 – 10 Nov 2026",
+      details: "Completed a Web Development internship, gaining practical exposure through assigned, project-based learning. Demonstrated team collaboration, communication, and problem-solving skills on assigned projects.",
+      tags: ["Web Development", "Project-Based Learning", "Teamwork", "Problem Solving"]
     },
     {
       role: "Project Intern Trainee, Full Stack Development",
