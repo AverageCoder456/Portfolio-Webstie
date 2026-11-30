@@ -3,7 +3,7 @@ export const portfolioData = {
     name: "Vishal Dharsan P S",
     role: "Computer Science Engineering Student & Software Developer",
     subtitle: "Computer Science Student & Software Developer",
-    bio: "Pre-final-year CSE student at Sri Krishna College of Engineering and Technology, with hands-on experience in full-stack development using Java and Spring Boot, along with internships spanning frontend and full-stack roles.",
+    bio: "Pre-final-year CSE student at Sri Krishna College of Technology, with hands-on experience in full-stack development using Java and Spring Boot, along with internships spanning frontend and full-stack roles.",
     heroBgImg: "/hero_portrait.jpg",
     aboutImg: "/about_portrait.jpg",
     profileImg: "/about_portrait.jpg",
@@ -18,12 +18,12 @@ export const portfolioData = {
   },
   aboutMe: {
     description: [
-      "I am a pre-final-year Computer Science Engineering student at Sri Krishna College of Engineering and Technology, with hands-on experience in full-stack development using Java and Spring Boot.",
+      "I am a pre-final-year Computer Science Engineering student at Sri Krishna College of Technology, with hands-on experience in full-stack development using Java and Spring Boot.",
       "I have completed internships spanning frontend and full-stack roles where I built responsive web components and integrated API controllers.",
       "Motivated by clean, well-structured code, solid data structures, and continuous learning, I enjoy designing backend architectures and solving algorithmic challenges."
     ],
     stats: {
-      university: "Sri Krishna College of Engineering and Technology",
+      university: "Sri Krishna College of Technology",
       degree: "B.E. Computer Science and Engineering",
       year: "3rd Year",
       cgpa: "8.1"
@@ -73,7 +73,7 @@ export const portfolioData = {
   ],
   education: [
     {
-      institution: "Sri Krishna College of Engineering and Technology",
+      institution: "Sri Krishna College of Technology",
       degree: "Bachelor of Engineering — Computer Science and Engineering",
       period: "2024 – 2028",
       status: "Pre-final Year",

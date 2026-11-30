@@ -75,7 +75,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.45, ease: [0.16, 1, 0.3, 1] }}
           >
             <p className="hero-statement-desc">
-              Pre-final-year Computer Science student at <strong>SKCET, Coimbatore</strong>. Specializing in <strong>Java, Spring Boot, React, and MySQL</strong>. I architect resilient microservices, high-concurrency pipelines, and clean transactional APIs.
+              Pre-final-year Computer Science student at <strong>SKCT, Coimbatore</strong>. Specializing in <strong>Java, Spring Boot, React, and MySQL</strong>. I architect resilient microservices, high-concurrency pipelines, and clean transactional APIs.
             </p>
 
             <div className="hero-action-links">
